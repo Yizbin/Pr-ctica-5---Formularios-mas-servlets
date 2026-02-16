@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión</title>
+</head>
+<body>
+    <form name="form_iniciar_sesion" method="post" action="/NebulaMusicAppWeb/autenticacion" enctype="application/x-www-form-urlencoded">
+        <div name="titulo">
+            <span>Utiliza tus credenciales para iniciar</span>
+        </div>
+        
+        <div name="correo">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" required minlength="5" maxlength="100">
+        </div>
+        
+        <div name="contrasenia">
+            <label for="contrasenia">Contraseña</label>
+            <input id="contrasenia" name="contrasenia" type="password" required>
+        </div>
+        
+        <div name="options">
+            <p>¿Aun no tienes una cuenta? <a href="./registro.html">Registrate aquí</a></p>
+            <button type="submit">Iniciar</button>
+            <button type="reset">Cancelar</button>
+        </div>
+    </form>
+</body>
+</html>

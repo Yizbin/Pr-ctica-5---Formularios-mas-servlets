@@ -1,0 +1,6 @@
+org\itson\nebulamusicappweb\resources\JakartaEE10Resource.class
+org\itson\nebulamusicaweb\servlets\RegistroServlet.class
+org\itson\nebulamusicaweb\servlets\AutenticacionServlet.class
+org\itson\nebulamusicaweb\models\Usuario.class
+org\itson\nebulamusicaweb\repositories\UsuarioBD.class
+org\itson\nebulamusicappweb\JakartaRestConfiguration.class
